@@ -2,4 +2,4 @@
 
 ## Links
 
-* [Adding **Numericalsgps** package to GAP within SageMath](TODO)
+* [Adding **Numericalsgps** package to GAP within SageMath](Numericalsgps on SageMath)
